@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T07:43:08Z",
+ "fetched_at": "2026-12-04T08:00:28Z",
  "rows": [
   {
    "Name": "First Stand: All In 2027",
@@ -80,19 +80,6 @@
    "Date__precision": ""
   },
   {
-   "Name": "LEC 2027 Winter Playoffs",
-   "OverviewPage": "LEC/2027 Season/Winter Playoffs",
-   "League": "LoL EMEA Championship",
-   "Year": "2027",
-   "DateStart": "",
-   "Date": "",
-   "IsPlayoffs": "1",
-   "TournamentLevel": "Primary",
-   "IsQualifier": "0",
-   "DateStart__precision": "",
-   "Date__precision": ""
-  },
-  {
    "Name": "LCS 2027 Promotion",
    "OverviewPage": "LCS/2027 Season/Promotion",
    "League": "League of Legends Championship Series",
@@ -111,12 +98,25 @@
    "League": "LoL EMEA Championship",
    "Year": "2027",
    "DateStart": "2027-01-15",
-   "Date": "",
+   "Date": "2027-02-21",
    "IsPlayoffs": "0",
    "TournamentLevel": "Primary",
    "IsQualifier": "0",
    "DateStart__precision": "1",
-   "Date__precision": ""
+   "Date__precision": "1"
+  },
+  {
+   "Name": "LEC 2027 Winter Playoffs",
+   "OverviewPage": "LEC/2027 Season/Winter Playoffs",
+   "League": "LoL EMEA Championship",
+   "Year": "2027",
+   "DateStart": "2027-02-27",
+   "Date": "2027-03-14",
+   "IsPlayoffs": "1",
+   "TournamentLevel": "Primary",
+   "IsQualifier": "0",
+   "DateStart__precision": "1",
+   "Date__precision": "1"
   }
  ]
 }
