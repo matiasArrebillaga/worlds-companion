@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T21:44:08Z",
+ "fetched_at": "2026-12-05T07:58:38Z",
  "rows": [
   {
    "Name": "First Stand: All In 2027",
@@ -70,6 +70,58 @@
    "Name": "LEC 2027 Summer",
    "OverviewPage": "LEC/2027 Season/Summer Season",
    "League": "LoL EMEA Championship",
+   "Year": "2027",
+   "DateStart": "",
+   "Date": "",
+   "IsPlayoffs": "0",
+   "TournamentLevel": "Primary",
+   "IsQualifier": "0",
+   "DateStart__precision": "",
+   "Date__precision": ""
+  },
+  {
+   "Name": "LPL 2027 League Cup",
+   "OverviewPage": "LPL/2027 Season/League Cup",
+   "League": "Tencent LoL Pro League",
+   "Year": "2027",
+   "DateStart": "",
+   "Date": "",
+   "IsPlayoffs": "0",
+   "TournamentLevel": "Primary",
+   "IsQualifier": "0",
+   "DateStart__precision": "",
+   "Date__precision": ""
+  },
+  {
+   "Name": "LPL 2027 Spring Placements",
+   "OverviewPage": "LPL/2027 Season/Spring Placements",
+   "League": "Tencent LoL Pro League",
+   "Year": "2027",
+   "DateStart": "",
+   "Date": "",
+   "IsPlayoffs": "0",
+   "TournamentLevel": "Primary",
+   "IsQualifier": "0",
+   "DateStart__precision": "",
+   "Date__precision": ""
+  },
+  {
+   "Name": "LPL 2027 Spring Playoffs",
+   "OverviewPage": "LPL/2027 Season/Spring Playoffs",
+   "League": "Tencent LoL Pro League",
+   "Year": "2027",
+   "DateStart": "",
+   "Date": "",
+   "IsPlayoffs": "1",
+   "TournamentLevel": "Primary",
+   "IsQualifier": "0",
+   "DateStart__precision": "",
+   "Date__precision": ""
+  },
+  {
+   "Name": "LPL 2027 Spring",
+   "OverviewPage": "LPL/2027 Season/Spring Season",
+   "League": "Tencent LoL Pro League",
    "Year": "2027",
    "DateStart": "",
    "Date": "",
