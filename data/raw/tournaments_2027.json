@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T23:00:00Z",
+ "fetched_at": "2026-12-11T15:19:41Z",
  "rows": [
   {
    "Name": "First Stand: All In 2027",
@@ -151,6 +151,19 @@
    "Year": "2027",
    "DateStart": "2027-01-15",
    "Date": "2027-02-21",
+   "IsPlayoffs": "0",
+   "TournamentLevel": "Primary",
+   "IsQualifier": "0",
+   "DateStart__precision": "1",
+   "Date__precision": "1"
+  },
+  {
+   "Name": "LCS 2027 Lock-In",
+   "OverviewPage": "LCS/2027 Season/Lock-In",
+   "League": "League of Legends Championship Series",
+   "Year": "2027",
+   "DateStart": "2027-01-23",
+   "Date": "2027-03-14",
    "IsPlayoffs": "0",
    "TournamentLevel": "Primary",
    "IsQualifier": "0",
